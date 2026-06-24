@@ -1,0 +1,21 @@
+# =============================================================
+# Configuration file for the Mini GitOps Engine
+# Upload this to your GitHub repository.
+# The engine will detect it and reconcile Docker state accordingly.
+# =============================================================
+
+application_name: "my-web-app"
+
+# Docker image to deploy (format: name:tag or registry/name:tag)
+image: "nginx:1.27-alpine"
+
+# Port mapping: container → host
+port_mapping:
+  container_port: 80
+  host_port: 8080
+
+# Optional environment variables for the container
+environment:
+  APP_ENV: "production"
+  LOG_LEVEL: "info"
+  MAX_WORKERS: "4"

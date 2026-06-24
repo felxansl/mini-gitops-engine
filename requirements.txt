@@ -1,0 +1,20 @@
+# Mini GitOps Engine - Dependencies
+# Most recent stable versions (June 2026)
+
+# YAML schema validation
+pydantic==2.13.4
+
+# Interaction with remote Git repositories
+GitPython==3.1.44
+
+# Official Docker SDK for Python
+docker==7.1.0
+
+# Command Line Interface (CLI)
+typer==0.26.7
+
+# YAML file parsing
+PyYAML==6.0.2
+
+# Rich: colorful terminal output (explicit Typer dependency)
+rich==13.9.4
