@@ -72,7 +72,7 @@ git --version
 ### Linux / macOS
 
 ```bash
-git clone https://github.com/your-user/mini-gitops-engine.git
+git clone https://github.com/felxansl/mini-gitops-engine.git
 cd mini-gitops-engine
 
 python -m venv .venv
@@ -84,7 +84,7 @@ pip install -r requirements.txt
 ### Windows (PowerShell)
 
 ```powershell
-git clone https://github.com/your-user/mini-gitops-engine.git
+git clone https://github.com/felxansl/mini-gitops-engine.git
 cd mini-gitops-engine
 
 python -m venv .venv
@@ -103,7 +103,7 @@ Set-ExecutionPolicy RemoteSigned -Scope CurrentUser
 ### Windows (CMD)
 
 ```cmd
-git clone https://github.com/your-user/mini-gitops-engine.git
+git clone https://github.com/felxansl/mini-gitops-engine.git
 cd mini-gitops-engine
 
 python -m venv .venv
